@@ -7,7 +7,7 @@ Sign up for an account at [http://appodeal.com/](http://appodeal.com/).
 
 ## Integrating the Appodeal SDK Objective-C projects
 
-[**Getting Started for Objective-C projects**](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Getting-Started)
+[**Getting Started for Objective-C projects**](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Getting-Started-Objective-C)
 
 * [Video integration](https://github.com/appodeal/appodeal-ios-demo/wiki/Video-Integration)   
 
