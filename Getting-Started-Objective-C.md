@@ -21,37 +21,22 @@ Adding the SDK to your Xcode project
 
 Appodeal TVOS SDK works on >= TVOS 9.0 version and is compatible with both ARC and non-ARC projects. It depends (Project Settings -> Build Phases -> Link Binary With Libraries) on the following Apple frameworks:
 
+* MobileCoreService
+* TVMLKit
 * AdSupport
-* AudioToolbox
 * AVFoundation
-* CFNetwork
-* CoreFoundation
 * CoreGraphics
-* CoreImage
-* CoreLocation
-* CoreMedia
-* CoreMotion
-* CoreTelephony
-* EventKit
-* EventKitUI
-* JavaScriptCore
-* libc++
-* libsqlite3.dylib
-* libxml2.2.dylib
-* libz.dylib
-* MediaPlayer
-* MessageUI
-* MobileCoreServices
-* QuartzCore
-* SafariServices   
-* Security
-* Social
 * StoreKit
 * SystemConfiguration
-* Twitter
+* JavaScriptCore
+* CoreMedia
 * UIKit
-* WebKit
-* CoreBluetooth
+* CoreText
+* AudioToolbox
+* libc++.tbd
+* libsqlite3.tbd
+* libsqlite3.0.tbd
+* libz.tbd
 
 You will need the latest developer tools in order to build Appodeal TVOS SDK. Old Xcode versions might work, but compatibility will not be explicitly maintained.
 
