@@ -23,7 +23,7 @@ Sign up for an account at [http://appodeal.com/](http://appodeal.com/).
 ## Demo project Appodeal TVOS SDK
 Appodeal provides a sample integration project available on [GitHub]  (https://github.com/appodeal/appodeal-apple-tv-sdk-demo)  
 
-## Preparing Your Apps for iOS9 
+## Preparing Your Apps for TVOS9 
 To avoid a major drop in revenue publishers should turn off App Transport Security until further notice.
 
 To ensure monetisation with some adnetworks in Appodeal is not impacted, publishers should add the following to their plist file to allow any insecure connection:
