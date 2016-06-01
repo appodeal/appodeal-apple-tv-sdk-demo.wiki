@@ -3,7 +3,7 @@
 
 
 **Guides for Objective-C projects**
-* [Getting Started Objective-C](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Getting-Started)
+* [Getting Started Objective-C](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Getting-Started-Objective-C)
 * [Integrating Video Ads](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Video-Integration)
 
 **Advanced usage for Objective-C projects**
