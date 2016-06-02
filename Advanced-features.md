@@ -24,5 +24,5 @@ To disable automatic caching for rewarded videos use, as default it's enabled:
 ``` 
 ##Disabling networks
 ```objective-c
-[Appodeal disableNetworkForAdType:AppodealAdTypeRewardedVideo name:kAppodealAdMobNetworkName];
+[Appodeal disableNetworkForAdType:AppodealAdTypeRewardedVideo name:kAppodealAppLovinNetworkName];
 ```
