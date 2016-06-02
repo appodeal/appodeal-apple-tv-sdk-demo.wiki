@@ -1,5 +1,5 @@
 # Appodeal TVOS SDK
-![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/1TL0S48l)  
+![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://blank)  
 The Appodeal iOS SDK is a mediation network. It
 provides the functionality for showing interstitials, banner and video ads.
 
@@ -12,7 +12,7 @@ Adding the SDK to your Xcode project
 ------------
 ### Download SDK
 
-1. Download the [latest TVOS SDK version](https://bit.ly/1TL0S48l) and extract Appodeal TVOS SDK.
+1. Download the [latest TVOS SDK version](https://blank) and extract Appodeal TVOS SDK.
 2. Open your project in Xcode, then drag and drop **Appodeal.framework** and **Resources** folder onto your project or workspace (use the "Product Navigator view") and choose "Copy items into destination group's folder and click Finish".  
 
 ![](http://dl.dropbox.com/s/8z80aridd4gqxub/Screen%20Shot%202015-04-23%20at%204.30.58%20PM.png)
