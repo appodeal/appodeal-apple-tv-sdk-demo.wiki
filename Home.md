@@ -18,7 +18,7 @@ Sign up for an account at [http://appodeal.com/](http://appodeal.com/).
 ## Integrating the Appodeal SDK Swift projects
 
 [**Getting Started Swift**](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Getting-Started-Swift)
-* [Integrating Video Ads](https://github.com/appodealappodeal-apple-tv-sdk-demo/wiki/Video-Integration-Swift)
+* [Integrating Video Ads](https://github.com/appodeal/appodeal-apple-tv-sdk-demo/wiki/Video-Integration-Swift)
 
 ## Demo project Appodeal TVOS SDK
 Appodeal provides a sample integration project available on [GitHub]  (https://github.com/appodeal/appodeal-apple-tv-sdk-demo)  
