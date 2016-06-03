@@ -1,5 +1,5 @@
 # Appodeal TVOS SDK   
-![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://blank)  
+![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/24m7Gek)  
 
 Thanks for taking a look at Appodeal! We take pride in having an easy-to-use, flexible monetisation solution that works across multiple platforms.
 
