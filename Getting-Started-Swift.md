@@ -1,5 +1,5 @@
 # Appodeal TVOS SDK
-![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/24m7Gek)  
+![](https://img.shields.io/badge/version-v1.1.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/appodeal-tvos-sdk-1-1-0)  
 The Appodeal TVOS SDK is a mediation network. It
 provides the functionality for showing video ads.
 
