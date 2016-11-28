@@ -1,5 +1,5 @@
 # Appodeal TVOS SDK   
-![](https://img.shields.io/badge/version-v1.0.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/24m7Gek)  
+![](https://img.shields.io/badge/version-v1.1.0-brightgreen.svg) [![](https://img.shields.io/badge/download-here-red.svg)](https://bit.ly/appodeal-tvos-sdk-1-1-0)  
 
 Thanks for taking a look at Appodeal! We take pride in having an easy-to-use, flexible monetisation solution that works across multiple platforms.
 
@@ -22,23 +22,6 @@ Sign up for an account at [http://appodeal.com/](http://appodeal.com/).
 
 ## Demo project Appodeal TVOS SDK
 Appodeal provides a sample integration project available on [GitHub]  (https://github.com/appodeal/appodeal-apple-tv-sdk-demo)  
-
-## Preparing Your Apps for TVOS 9 
-To avoid a major drop in revenue publishers should turn off App Transport Security until further notice.
-
-To ensure monetisation with some adnetworks in Appodeal is not impacted, publishers should add the following to their plist file to allow any insecure connection:
-
-```
-<key>NSAppTransportSecurity</key> 
-<dict> 
-  <key>NSAllowsArbitraryLoads</key> 
-  <true/> 
-</dict> 
-```
-
-Developers can also edit the plist by adding `NSAppTransportSecurity` key of dictionary type with a dictionary element of `NSAllowsArbitraryLoads` of boolean type set to “Yes”.
-
-![](https://s3.amazonaws.com/appodeal-images/ATS.png)
 
 ### Remove warning during compilation
 Change Build options:  
